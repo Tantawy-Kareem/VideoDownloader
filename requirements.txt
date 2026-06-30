@@ -1,0 +1,17 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+PySide6>=6.6.0
+yt-dlp>=2024.1.1
+
+# ── Packaging ─────────────────────────────────────────────────────────────────
+pyinstaller>=6.3.0
+
+# ── Optional but recommended ──────────────────────────────────────────────────
+# mutagen         # for audio metadata reading (yt-dlp dependency)
+# certifi         # SSL certificates
+# websockets      # for some live stream extractors
+# brotli          # for brotli-compressed HTTP responses
+# pycryptodomex   # for AES-encrypted streams (some sites)
+
+# ── Dev / Testing ─────────────────────────────────────────────────────────────
+# pytest>=7.0
+# pytest-qt>=4.2
